@@ -29,15 +29,15 @@ export const SkillsSection = () => {
         <div className="grid gap-12 xl:grid-cols-[0.78fr_1.22fr] xl:items-start">
           <div className="text-left">
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary/75">
-              Capabilities
+              Expertise
             </p>
             <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-              Tools I Reach For <span className="text-primary">Often</span>
+              What I Bring <span className="text-primary">to the Work</span>
             </h2>
             <p className="mt-4 text-muted-foreground leading-7">
-              Instead of pretending every skill can be quantified perfectly, I
-              prefer showing the domains I work in repeatedly and the toolsets I
-              trust when moving from research to implementation.
+              This section highlights the domains I return to most often across
+              education research, teaching support, learner-focused design, and
+              analytical work.
             </p>
 
             <div className="mt-8 rounded-[1.75rem] border border-primary/12 bg-card/88 p-6 shadow-[0_20px_50px_-40px_rgba(99,102,241,0.45)] backdrop-blur-sm">

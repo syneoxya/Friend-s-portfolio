@@ -6,7 +6,7 @@ import {
   useScroll,
   useTransform,
 } from "framer-motion";
-import { ArrowDown, ArrowRight, FileText, Github, Linkedin } from "lucide-react";
+import { ArrowDown, ArrowRight, FileText, Globe, Linkedin } from "lucide-react";
 import { revealSoft, staggerContainer, viewportSettings } from "@/lib/scrollMotion";
 
 function useDarkMode() {
@@ -35,10 +35,10 @@ export const HeroSection = () => {
   const sectionRef = useRef(null);
   const [text] = useTypewriter({
     words: [
-      "AI/ML Researcher",
-      "Machine Learning Engineer",
-      "Johns Hopkins MSE Student",
-      "Builder of Intelligent Systems",
+      "Education Researcher",
+      "Teaching and Learning Technologist",
+      "Global Education Graduate Student",
+      "Program Designer for Learner Growth",
     ],
     loop: {},
     typeSpeed: 80,
@@ -108,7 +108,7 @@ export const HeroSection = () => {
             variants={revealSoft}
             className="inline-flex items-center gap-2 rounded-full border border-primary/15 bg-primary/8 px-4 py-2 text-sm font-medium text-primary"
           >
-            Researcher-engineer focused on intelligent systems
+            Education researcher focused on leadership, learning, and technology
           </Motion.p>
           <Motion.h1
             variants={revealSoft}
@@ -117,7 +117,7 @@ export const HeroSection = () => {
               (darkMode ? "text-white" : "text-gray-950")
             }
           >
-            Akshat Chauhan
+            Jingya Xu
           </Motion.h1>
           <Motion.h2
             variants={revealSoft}
@@ -136,24 +136,22 @@ export const HeroSection = () => {
               (darkMode ? "text-blue-100" : "text-slate-700")
             }
           >
-            I build research-driven ML systems across finance, medical
-            imaging, and generative modeling, with a bias toward ideas that
-            can survive contact with real data, real constraints, and real
-            users.
+            I explore how education, technology, and global leadership can
+            expand opportunity for students. My work spans education research,
+            teaching support, digital-age learning design, and initiatives that
+            help learners navigate global pathways with confidence.
           </Motion.p>
 
           <Motion.div
             variants={revealSoft}
             className="mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4"
           >
-            <a href="#projects" className="cosmic-button inline-flex items-center justify-center gap-2">
-              View My Work
+            <a href="#experience" className="cosmic-button inline-flex items-center justify-center gap-2">
+              View Experience
               <ArrowRight size={16} />
             </a>
             <a
-              href="https://drive.google.com/file/d/1N9ymFQYv7I4aS_p8393ZAJz8hLGaikyb/view?usp=drive_link"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/resume.pdf"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-primary px-6 py-2 text-primary transition-colors duration-300 hover:bg-primary/10"
             >
               <FileText size={16} />
@@ -166,16 +164,16 @@ export const HeroSection = () => {
             className="mt-8 flex flex-wrap justify-center gap-5 text-sm"
           >
             <a
-              href="https://github.com/syneoxya"
+              href="https://portfolium.com/jxu1911"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-foreground/80 hover:text-primary transition-colors"
             >
-              <Github size={16} />
-              GitHub
+              <Globe size={16} />
+              Portfolium
             </a>
             <a
-              href="https://www.linkedin.com/in/akshat--chauhan/"
+              href="https://www.linkedin.com/in/jingya-xu-1664a5353/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-foreground/80 hover:text-primary transition-colors"

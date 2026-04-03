@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion as Motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Github } from "lucide-react";
+import { ArrowRight, Briefcase } from "lucide-react";
 import { projects } from "@/data/projects";
 import { revealSoft, revealUp, staggerContainer, viewportSettings } from "@/lib/scrollMotion";
 
@@ -37,19 +37,18 @@ export const ProjectsSection = () => {
         >
           <Motion.div variants={revealUp} className="max-w-2xl text-left">
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary/75">
-              Project Showcase
+              Community & Leadership
             </p>
             <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-              Selected <span className="text-primary">Builds</span>
+              Service <span className="text-primary">Highlights</span>
             </h2>
           </Motion.div>
           <Motion.p
             variants={revealUp}
             className="max-w-2xl text-left text-muted-foreground md:text-right"
           >
-            A few representative systems that show how I approach multi-agent
-            workflows, generative modeling, retrieval, and applied computer
-            vision.
+            A few experiences that reflect how I approach service, student
+            support, and leadership beyond formal coursework.
           </Motion.p>
         </Motion.div>
 
@@ -80,28 +79,20 @@ export const ProjectsSection = () => {
               <div className="relative p-7">
                 <div className="flex items-center justify-between gap-4">
                   <span className="rounded-full border border-primary/15 bg-primary/8 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                    Featured Project
+                    {project.type}
                   </span>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-background/70 text-foreground/80 transition-colors hover:text-primary"
-                    title="Project Link"
-                  >
-                    <Github size={18} />
-                  </a>
+                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-background/70 text-foreground/80">
+                    <Briefcase size={18} />
+                  </div>
                 </div>
 
-                <div className="mt-8 flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[1.5rem] border border-border bg-background/75 p-4 sm:aspect-[3/2] sm:p-6">
-                  <Motion.img
-                    src={project.image}
-                    alt={project.title}
-                    whileHover={reduceMotion ? undefined : { scale: 1.08 }}
-                    transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                    className="h-full w-full object-contain"
-                    loading="lazy"
-                  />
+                <div className="mt-8 rounded-[1.5rem] border border-border bg-background/75 p-5">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary/75">
+                    {project.organization}
+                  </p>
+                  <p className="mt-3 text-sm text-muted-foreground">
+                    {project.period}
+                  </p>
                 </div>
 
                 <h3 className="mt-7 text-xl font-semibold sm:text-2xl">{project.title}</h3>
@@ -135,9 +126,9 @@ export const ProjectsSection = () => {
             className="cosmic-button inline-flex items-center gap-2"
             target="_blank"
             rel="noopener noreferrer"
-            href="https://github.com/syneoxya"
+            href="https://portfolium.com/jxu1911"
           >
-            Explore More on GitHub <ArrowRight size={16} />
+            View Portfolium Profile <ArrowRight size={16} />
           </a>
         </Motion.div>
       </div>

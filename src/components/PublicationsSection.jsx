@@ -38,15 +38,14 @@ export const PublicationsSection = () => {
             Publications
           </Motion.p>
           <Motion.h2 variants={revealUp} className="mt-4 text-3xl font-bold md:text-5xl">
-            Selected <span className="text-primary">Research</span> and
-            Publications
+            Selected <span className="text-primary">Publications</span>
           </Motion.h2>
           <Motion.p
             variants={revealUp}
             className="mt-5 text-base leading-7 text-muted-foreground md:text-lg"
           >
-            A focused snapshot of work across medical AI, forecasting, and
-            computer vision.
+            Published and accepted work spanning education economics, higher
+            education management, and AI-related conference research.
           </Motion.p>
         </Motion.div>
 
@@ -141,7 +140,7 @@ export const PublicationsSection = () => {
           className="mt-10 flex items-center justify-center gap-2 text-sm text-muted-foreground"
         >
           <ArrowRight className="h-4 w-4 text-primary" />
-          Additional paper links and preprints can be added here as they become
+          Additional publication links can be added here as they become
           available.
         </Motion.div>
       </div>

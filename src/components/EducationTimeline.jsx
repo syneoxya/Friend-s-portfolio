@@ -66,8 +66,8 @@ export const EducationTimeline = () => {
             Education <span className="text-primary">Timeline</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
-            A quick view of the academic experiences, teaching work, and
-            research roles that shaped my AI/ML foundation.
+            A quick view of the academic training that shaped my work in global
+            education, teaching, and digital learning.
           </p>
         </div>
 

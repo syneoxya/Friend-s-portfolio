@@ -1,4 +1,4 @@
-import { Briefcase, Code, User } from "lucide-react";
+import { BookOpen, Briefcase, Users } from "lucide-react";
 
 export const AboutSection = () => {
   return (
@@ -11,26 +11,28 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
           <div className="space-y-6 text-center lg:text-left">
             <h3 className="text-2xl font-semibold">
-              Researcher Building Applied AI Systems
+              Education Researcher Building Meaningful Learning Experiences
             </h3>
 
             <p className="text-muted-foreground">
-              I&apos;m pursuing my MSE in Computer Science at Johns Hopkins
-              University, after completing my B.Tech in Computer Science with a
-              specialization in AI and ML at VIT.
+              I&apos;m pursuing a Master of Science in Education at Johns
+              Hopkins University, with a focus on International Teaching and
+              Global Leadership plus Digital Age Teaching and Learning
+              Technology.
             </p>
 
             <p className="text-muted-foreground">
-              My current work spans inverse reinforcement learning for trading,
-              diffusion-based policy learning for surgical camera pose
-              estimation, generative modeling for biology, and production ML
-              systems for real-world deployment.
+              My background combines education research, teaching assistance,
+              student support, financial analysis, and academic writing. Across
+              those settings, I care most about helping ideas become clear,
+              useful, and accessible for learners.
             </p>
 
             <p className="text-muted-foreground">
-              I enjoy work that sits between research depth and engineering
-              execution: building models, validating them carefully, and turning
-              them into systems that other people can actually use.
+              I especially enjoy work at the intersection of global education,
+              program design, and technology-enhanced learning, where research
+              can directly improve how students explore futures and engage with
+              new opportunities.
             </p>
 
             <div className="flex flex-col justify-center gap-4 pt-4 sm:flex-row lg:justify-start">
@@ -38,12 +40,10 @@ export const AboutSection = () => {
                 Get In Touch
               </a>
               <a
-                href="https://drive.google.com/file/d/1N9ymFQYv7I4aS_p8393ZAJz8hLGaikyb/view?usp=drive_link"
+                href="/resume.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
-                target="_blank"
-                rel="noopener noreferrer"
               >
-                Download CV
+                Download Resume
               </a>
             </div>
           </div>
@@ -52,15 +52,16 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <Code className="h-6 w-6 text-primary" />
+                  <BookOpen className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">
-                    AI & Machine Learning
+                    Research & Analysis
                   </h4>
                   <p className="text-muted-foreground">
-                    Deep learning, LLMs, RAG, NLP, and computer vision applied
-                    to finance, medical imaging, and generative biology.
+                    Education research, literature review, data analysis, and
+                    publication support across higher education and learner
+                    development topics.
                   </p>
                 </div>
               </div>
@@ -69,16 +70,16 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <User className="h-6 w-6 text-primary" />
+                  <Users className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">
-                    Research & Innovation
+                    Teaching & Student Support
                   </h4>
                   <p className="text-muted-foreground">
-                    First-author and co-first-author research across
-                    forecasting, deepfake detection, and diffusion-based medical
-                    AI.
+                    Teaching assistant experience shaped by classroom
+                    coordination, learner communication, and creating more
+                    engaging educational environments.
                   </p>
                 </div>
               </div>
@@ -91,11 +92,12 @@ export const AboutSection = () => {
                 </div>
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">
-                    Development & Engineering
+                    Program & Content Design
                   </h4>
                   <p className="text-muted-foreground">
-                    End-to-end engineering with Python, FastAPI, React, cloud
-                    tooling, and production-oriented ML pipelines.
+                    Academic projects spanning gamified mental health support,
+                    global education podcasting, and long-term career
+                    exploration programming for students.
                   </p>
                 </div>
               </div>

@@ -29,8 +29,8 @@ export const ContactSection = () => {
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          Have a project in mind or want to collaborate? Feel free to reach out.
-          I&apos;m always open to discussing new opportunities.
+          I&apos;m open to conversations about education research, teaching,
+          student support, and technology-enhanced learning.
         </p>
 
         <div className="grid grid-cols-1 gap-12 xl:grid-cols-2">
@@ -47,10 +47,10 @@ export const ContactSection = () => {
                 <div className="text-left">
                   <h4 className="font-medium">Email</h4>
                   <a
-                    href="mailto:chauhanakshat24@gmail.com"
+                    href="mailto:jxu191@jh.edu"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    chauhanakshat24@gmail.com
+                    jxu191@jh.edu
                   </a>
                 </div>
               </div>
@@ -62,10 +62,10 @@ export const ContactSection = () => {
                 <div className="text-left">
                   <h4 className="font-medium">Phone</h4>
                   <a
-                    href="tel:+14436805464"
+                    href="tel:+14439251431"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    +1 (443) 680-5464
+                    +1 (443) 925-1431
                   </a>
                 </div>
               </div>
@@ -76,7 +76,7 @@ export const ContactSection = () => {
                 </div>
                 <div className="text-left">
                   <h4 className="font-medium">Location</h4>
-                  <p className="text-muted-foreground">Baltimore, MD, USA</p>
+                  <p className="text-muted-foreground">Baltimore, MD</p>
                 </div>
               </div>
             </div>
@@ -85,10 +85,10 @@ export const ContactSection = () => {
               <h4 className="font-medium mb-4">Connect With Me</h4>
               <div className="flex space-x-4 justify-center">
                 <a
-                  href="https://www.linkedin.com/in/akshat--chauhan/"
+                  href="https://www.linkedin.com/in/jingya-xu-1664a5353/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit Akshat Chauhan's LinkedIn profile"
+                  aria-label="Visit Jingya Xu's LinkedIn profile"
                   className="text-foreground/80 hover:text-primary transition-colors"
                 >
                   <Linkedin />

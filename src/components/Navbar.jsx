@@ -5,11 +5,12 @@ import { useEffect, useState } from "react";
 const navItems = [
   { name: "Home", href: "#hero" },
   { name: "About", href: "#about" },
+  { name: "Coursework", href: "#focus" },
   { name: "Education", href: "#education" },
   { name: "Experience", href: "#experience" },
   { name: "Publications", href: "#publications" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
+  { name: "Expertise", href: "#skills" },
+  { name: "Service", href: "#projects" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -39,7 +40,7 @@ export const Navbar = () => {
           href="#hero"
         >
           <span className="relative z-10">
-            <span className="text-glow text-foreground">Akshat Chauhan</span>
+            <span className="text-glow text-foreground">Jingya Xu</span>
           </span>
         </a>
 

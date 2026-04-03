@@ -4,21 +4,21 @@ import { revealSoft, revealUp, staggerContainer, viewportSettings } from "@/lib/
 
 const focusAreas = [
   {
-    title: "Inverse RL for Trading",
+    title: "S.M.I.L.E. Mental Health Support App",
     description:
-      "Modeling high-frequency trading behavior from large-scale limit order book trajectories and recovering latent reward signals.",
+      "Developed a gamified mental health support concept for tech-savvy students in Korea, positioning the product in an underserved space and framing its educational value through entrepreneurial analysis.",
     accent: "from-cyan-500/30 to-sky-500/10",
   },
   {
-    title: "Medical Diffusion Policies",
+    title: "Educational Podcast on Global Education Issues",
     description:
-      "Exploring diffusion-based policy learning for endoscopic camera pose estimation in low-texture surgical environments.",
+      "Co-created a podcast blending research, real-life case studies, and expert voices to explore major global education issues through an engaging collaborative format.",
     accent: "from-fuchsia-500/30 to-violet-500/10",
   },
   {
-    title: "Generative Biology",
+    title: "Career Exploration Program for Chinese High School Students",
     description:
-      "Designing biologically grounded promoter generation pipelines with validation models for synthetic regulatory sequences.",
+      "Designed a multi-year career exploration program for Chinese students in international schools, including self-assessment, reflective activities, family-career discussions, and global pathway planning.",
     accent: "from-emerald-500/30 to-teal-500/10",
   },
 ];
@@ -48,10 +48,10 @@ export const CurrentFocusSection = () => {
         >
           <Motion.div variants={revealUp} className="max-w-2xl text-left">
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary/75">
-              Current Focus
+              Coursework Highlights
             </p>
             <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-              What I&apos;m <span className="text-primary">Working On Now</span>
+              Academic <span className="text-primary">Projects</span>
             </h2>
           </Motion.div>
         </Motion.div>

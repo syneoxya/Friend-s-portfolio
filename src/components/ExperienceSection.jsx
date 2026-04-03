@@ -32,7 +32,7 @@ export const ExperienceSection = () => {
               Experience
             </p>
             <h2 className="mt-4 text-3xl font-bold md:text-4xl">
-              Labs, Teams, and <span className="text-primary">Systems</span>
+              Research, Teaching, and <span className="text-primary">Analysis</span>
             </h2>
           </Motion.div>
           <p className="max-w-2xl text-left text-muted-foreground md:text-right"></p>
