@@ -50,7 +50,7 @@ export const ContactSection = () => {
                     href="mailto:jxu191@jh.edu"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    jxu191@jh.edu
+                    aseliaxu@gmail.com
                   </a>
                 </div>
               </div>
@@ -76,7 +76,7 @@ export const ContactSection = () => {
                 </div>
                 <div className="text-left">
                   <h4 className="font-medium">Location</h4>
-                  <p className="text-muted-foreground">Baltimore, MD</p>
+                  <p className="text-muted-foreground">Irvine, CA</p>
                 </div>
               </div>
             </div>
@@ -102,7 +102,10 @@ export const ContactSection = () => {
 
             <form className="space-y-6" onSubmit={handleSubmit}>
               <div>
-                <label htmlFor="name" className="block text-sm font-medium mb-2">
+                <label
+                  htmlFor="name"
+                  className="block text-sm font-medium mb-2"
+                >
                   Your Name
                 </label>
                 <input
@@ -153,7 +156,7 @@ export const ContactSection = () => {
                 type="submit"
                 disabled={isSubmitting}
                 className={cn(
-                  "cosmic-button w-full flex items-center justify-center gap-2"
+                  "cosmic-button w-full flex items-center justify-center gap-2",
                 )}
               >
                 {isSubmitting ? "Sending..." : "Send Message"}
